@@ -1,0 +1,8 @@
+# Direct third-party dependencies imported by the notebook.
+# Exact package versions were not recorded in the saved notebook.
+numpy
+pandas
+scikit-learn
+imbalanced-learn
+matplotlib
+seaborn
